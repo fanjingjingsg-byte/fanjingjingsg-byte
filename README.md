@@ -5,7 +5,7 @@
 专注于打造简洁、流畅的数字产品。  
 工作之余，我喜欢写博客、拍照，也会参与开源项目。
 
-🌐 [个人网站](https://fanjingjingsg-byte.github.io/) · 🐦 [X](https://x.com/JingjingFa8m9n) · 📕 [微信公众号](#-写作) · ✉️ [Email](mailto:fanjingjingsg@gmail.com)
+🌐 [个人网站](https://fanjingjingsg-byte.github.io/) · 🐦 [X](https://x.com/JingjingFa8m9n) · 📕 [微信公众号](#-微信公众号) · ✉️ [Email](mailto:fanjingjingsg@gmail.com)
 
 ---
 
@@ -36,6 +36,15 @@ Vue · ECharts
 - [约会软件 CEO 公开质疑 Claude“拒写代码”：AI 编程助手，到底该听谁的？](https://mp.weixin.qq.com/s/3QmhuOWpZqLpy3OaW4mJOg)
 - [别轻易试这句 Prompt：我让 ChatGPT 拉了个群，看各路 AI 怎么在背后吐槽我](https://mp.weixin.qq.com/s/tWU8zt81j5XEso9cGatPXQ)
 - [别再当“提示词调参侠”了！大模型时代，AI 产品经理在 PE 中的核心壁垒与专业标准](https://mp.weixin.qq.com/s/W6uln3ItNGQfmtr-BX5MeQ)
+
+---
+
+## 📕 微信公众号
+
+<p align="center">
+  <img src="assets/wechat-qr.jpg" width="200" alt="微信公众号二维码"/>
+</p>
+<p align="center">微信扫码关注，第一时间收到新文章 🔔</p>
 
 ---
 
