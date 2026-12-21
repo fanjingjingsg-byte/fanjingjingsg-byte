@@ -9,7 +9,7 @@
 专注于打造简洁、流畅的数字产品。  
 工作之余，我喜欢写博客、拍照，也会参与开源项目。
 
-🌐 [个人网站](https://fanjingjingsg-byte.github.io/) · 📕 [博客](https://fanjingjingsg-byte.github.io/) · ✉️ [Email](mailto:hello@example.com)
+🌐 [个人网站](https://fanjingjingsg-byte.github.io/) · 📕 [博客](https://fanjingjingsg-byte.github.io/) · ✉️ [Email](mailto:fanjingjingsg@gmail.com)
 
 ---
 
