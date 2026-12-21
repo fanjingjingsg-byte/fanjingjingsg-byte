@@ -1,9 +1,5 @@
 # Hi, I'm Jingjing Fan 👋
 
-[![点击进入个人网站](https://raw.githubusercontent.com/fanjingjingsg-byte/fanjingjingsg-byte/main/assets/portfolio-launch.svg)](https://fanjingjingsg-byte.github.io/)
-
-<p align="center"><sub>点击上方图片，进入我的个人网站</sub></p>
-
 我做前端开发，也参与界面设计。  
 我喜欢琢磨交互细节，比如怎样让一个复杂的表单填起来更轻松。  
 专注于打造简洁、流畅的数字产品。  
