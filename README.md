@@ -34,6 +34,7 @@ Vue · ECharts
 - [OpenAI 正式发布 GPT-6.3 Astra！看懂 1 小时视频成本暴降 95%，Plus 会员额度直接翻三倍](https://mp.weixin.qq.com/s/7AzISrtOhqx9NW3nCLqAiw)
 - [ChatGPT 搜索每周换掉 74% 信源！做内容只卷搜索引擎排名的时代彻底结束了](https://mp.weixin.qq.com/s/pAk_kHwtl0DfgiTNY36ivA)
 - [约会软件 CEO 公开质疑 Claude“拒写代码”：AI 编程助手，到底该听谁的？](https://mp.weixin.qq.com/s/3QmhuOWpZqLpy3OaW4mJOg)
+- [别轻易试这句 Prompt：我让 ChatGPT 拉了个群，看各路 AI 怎么在背后吐槽我](https://mp.weixin.qq.com/s/tWU8zt81j5XEso9cGatPXQ)
 
 ---
 
