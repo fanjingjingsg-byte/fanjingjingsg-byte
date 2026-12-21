@@ -5,7 +5,7 @@
 专注于打造简洁、流畅的数字产品。  
 工作之余，我喜欢写博客、拍照，也会参与开源项目。
 
-🌐 [个人网站](https://fanjingjingsg-byte.github.io/) · 🐦 [X](https://x.com/JingjingFa8m9n) · ✉️ [Email](mailto:fanjingjingsg@gmail.com)
+🌐 [个人网站](https://fanjingjingsg-byte.github.io/) · 🐦 [X](https://x.com/JingjingFa8m9n) · 📕 [微信公众号](#-写作) · ✉️ [Email](mailto:fanjingjingsg@gmail.com)
 
 ---
 
@@ -29,7 +29,7 @@ Vue · ECharts
 
 ## ✍️ 写作
 
-我写关于 AI、设计与产品的思考。
+我写关于 AI、设计与产品的思考，以下文章首发于我的**微信公众号**，欢迎阅读关注。
 
 - [OpenAI 正式发布 GPT-6.3 Astra！看懂 1 小时视频成本暴降 95%，Plus 会员额度直接翻三倍](https://mp.weixin.qq.com/s/7AzISrtOhqx9NW3nCLqAiw)
 - [ChatGPT 搜索每周换掉 74% 信源！做内容只卷搜索引擎排名的时代彻底结束了](https://mp.weixin.qq.com/s/pAk_kHwtl0DfgiTNY36ivA)
