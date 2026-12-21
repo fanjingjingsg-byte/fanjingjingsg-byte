@@ -33,11 +33,11 @@ Vue · ECharts
 
 ## ✍️ 写作
 
-我写关于前端、设计与产品的思考。
+我写关于 AI、设计与产品的思考。
 
-- [文章标题占位符 —— 替换为你的文章链接](https://example.com)
-- [文章标题占位符 —— 替换为你的文章链接](https://example.com)
-- [文章标题占位符 —— 替换为你的文章链接](https://example.com)
+- [OpenAI 正式发布 GPT-6.3 Astra！看懂 1 小时视频成本暴降 95%，Plus 会员额度直接翻三倍](https://mp.weixin.qq.com/s/7AzISrtOhqx9NW3nCLqAiw)
+- [ChatGPT 搜索每周换掉 74% 信源！做内容只卷搜索引擎排名的时代彻底结束了](https://mp.weixin.qq.com/s/pAk_kHwtl0DfgiTNY36ivA)
+- [约会软件 CEO 公开质疑 Claude“拒写代码”：AI 编程助手，到底该听谁的？](https://mp.weixin.qq.com/s/3QmhuOWpZqLpy3OaW4mJOg)
 
 ---
 
